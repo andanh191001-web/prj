@@ -1,0 +1,29 @@
+{
+  "name": "Hệ Thống Thu Gom Rác Thải Xanh",
+  "short_name": "Gom Rác Xanh",
+  "description": "Hệ thống quản lý thu gom và tái chế rác thải đô thị - Smart City",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7fa",
+  "theme_color": "#00b894",
+  "orientation": "portrait",
+  "categories": [
+    "productivity",
+    "utilities",
+    "environment"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

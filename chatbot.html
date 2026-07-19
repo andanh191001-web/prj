@@ -1,0 +1,76 @@
+<!-- chatbot.html -->
+<!-- Phần HTML cho chatbot - thêm vào cuối file index.html trước thẻ </body> -->
+
+<!-- CHATBOT AI -->
+<div id="chatbot-container" class="hidden">
+  <div class="chatbot-toggle" onclick="toggleChatbot()">
+    <i class="fa-solid fa-robot"></i>
+    <span class="chatbot-badge">AI</span>
+  </div>
+  <div id="chatbot-window" class="chatbot-window hidden">
+    <div class="chatbot-header">
+      <div class="chatbot-header-info">
+        <i class="fa-solid fa-robot" style="font-size: 1.2rem"></i>
+        <div>
+          <strong>Trợ lý AI Xanh</strong>
+          <span style="font-size: 0.7rem; opacity: 0.7">Online</span>
+        </div>
+      </div>
+      <button
+        onclick="toggleChatbot()"
+        style="
+          background: none;
+          border: none;
+          color: white;
+          font-size: 1.2rem;
+          cursor: pointer;
+        "
+      >
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="chatbot-messages" id="chatbot-messages">
+      <div class="chat-message bot">
+        <div class="message-content">
+          <i
+            class="fa-solid fa-robot"
+            style="margin-right: 8px; color: #00b894"
+          ></i>
+          Xin chào! Tôi là trợ lý AI của Hệ thống Quản lý Rác thải Xanh. Tôi có
+          thể giúp bạn:
+          <ul
+            style="margin: 8px 0 0 20px; font-size: 0.85rem; line-height: 1.6"
+          >
+            <li>Phân loại rác thải đúng cách</li>
+            <li>Hướng dẫn sử dụng hệ thống</li>
+            <li>Giải đáp thắc mắc về điểm xanh</li>
+            <li>Tư vấn tái chế và bảo vệ môi trường</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="chatbot-input-area">
+      <input
+        type="text"
+        id="chatbot-input"
+        placeholder="Nhập câu hỏi của bạn..."
+        onkeypress="if (event.key === 'Enter') sendChatMessage();"
+      />
+      <button
+        onclick="sendChatMessage()"
+        style="
+          background: linear-gradient(135deg, #00b894 0%, #00cec9 100%);
+          color: white;
+          border: none;
+          border-radius: 50%;
+          width: 40px;
+          height: 40px;
+          cursor: pointer;
+          flex-shrink: 0;
+        "
+      >
+        <i class="fa-solid fa-paper-plane"></i>
+      </button>
+    </div>
+  </div>
+</div>
